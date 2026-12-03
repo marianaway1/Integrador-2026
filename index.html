@@ -854,5 +854,22 @@
   setInterval(changeQuote, 5000);
 </script>
 <script src="busca.js"></script>
+    <script>
+  fetch('musicas.json')
+    .then(r => r.json())
+    .then(musicas => {
+      document.querySelectorAll('#track-musicas .card-media').forEach(media => {
+        const img = media.querySelector('img');
+        const m = musicas.find(x => x.imagem === img.getAttribute('src'));
+        if (!m) return;
+
+        const a = document.createElement('a');
+        a.href = 'musica.html?id=' + encodeURIComponent(m.id);
+        a.appendChild(img);
+        media.prepend(a);
+      });
+    })
+    .catch(e => console.error(e));
+</script>
 </body>
 </html>
