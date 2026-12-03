@@ -613,12 +613,16 @@
             font-size: 12px;
         }
 
-       @media (max-width: 850px) {
+   @media (max-width: 850px) {
   .page-content { padding: 10px 10px 0 10px; }
   .header { padding: 14px 16px; }
   .header-search-container { order: 3; max-width: 100%; flex-basis: 100%; margin: 0; }
   .header-nav { order: 2; margin-left: auto; gap: 4px; }
-  .quote-text { font-size: 14px; }
+
+  .c { flex-direction: column; min-height: auto; }
+  .principal { width: 100%; padding: 14px; }
+  .card-principal { padding: 18px; }
+  .lista-resenhas { width: 100%; padding: 18px 14px; overflow-y: visible; }
 }
 
 @media (max-width: 480px) {
@@ -627,9 +631,7 @@
   .header-nav a { padding: 8px 10px; }
   .header-nav a span.nav-label { display: none; }
   .header-nav a.active span.nav-label { display: inline; }
-  .nav-arrow { display: none; }
-}
-        }
+}      
     </style>
 </head>
 
