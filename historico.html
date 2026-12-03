@@ -464,13 +464,22 @@
             }
         }
 
-        @media (prefers-reduced-motion: reduce) {
+    @media (max-width: 850px) {
+  .page-content { padding: 10px 10px 0 10px; }
+  .header { padding: 14px 16px; }
+  .header-search-container { order: 3; max-width: 100%; flex-basis: 100%; margin: 0; }
+  .header-nav { order: 2; margin-left: auto; gap: 4px; }
+  .quote-text { font-size: 14px; }
+}
 
-            .item-resenhas,
-            .item-seta,
-            .mini-card {
-                transition: none;
-            }
+@media (max-width: 480px) {
+  .header-logo span { font-size: 17px; }
+  .header-nav { width: 100%; justify-content: space-around; order: 3; }
+  .header-nav a { padding: 8px 10px; }
+  .header-nav a span.nav-label { display: none; }
+  .header-nav a.active span.nav-label { display: inline; }
+  .nav-arrow { display: none; }
+}
         }
     </style>
 </head>
@@ -499,7 +508,7 @@
                         <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
                         <polyline points="9 22 9 12 15 12 15 22"></polyline>
                     </svg>
-                    <span>Início</span>
+                    <span class="nav-label">Início</span>
                 </a>
                 <a href="planos.html">
                     <svg width="18" height="18" viewBox="0 0 24 24">
@@ -507,7 +516,7 @@
                         <path d="M11 3v18"></path>
                         <path d="M4 9h16"></path>
                     </svg>
-                    <span>Planos</span>
+                    <span class="nav-label">Planos</span>
                 </a>
                 <a href="historico.html" class="active" aria-current="page">
                     <svg width="18" height="18" viewBox="0 0 24 24">
@@ -515,14 +524,14 @@
                         <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3z"></path>
                         <path d="M3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"></path>
                     </svg>
-                    <span>Histórico</span>
+                    <span class="nav-label">Histórico</span>
                 </a>
                 <a href="perfil.html">
                     <svg width="18" height="18" viewBox="0 0 24 24">
                         <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                         <circle cx="12" cy="7" r="4"></circle>
                     </svg>
-                    <span>Usuário</span>
+                    <span class="nav-label">Usuário</span>
                 </a>
             </nav>
         </header>
