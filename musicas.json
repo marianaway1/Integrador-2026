@@ -11,8 +11,20 @@
     "genero": "Thrash / Death Metal",
     "descricao": "Faixa dos primeiros anos do Sepultura, crua e agressiva, que mostra a força da banda mesmo em meio a mudanças de formação ao longo da carreira.",
     "resenhas": [
-      { "usuario": "Ciclaninho", "nota": 5, "texto": "Pesada, rápida e cheia de atitude. Clássico do início do Sepultura.", "curtidas": 40, "views": 90 },
-      { "usuario": "Amo_música", "nota": 4, "texto": "A produção é crua, mas é isso que dá o charme.", "curtidas": 12, "views": 35 }
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "Pesada, rápida e cheia de atitude. Clássico do início do Sepultura.",
+        "curtidas": 40,
+        "views": 90
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 4,
+        "texto": "A produção é crua, mas é isso que dá o charme.",
+        "curtidas": 12,
+        "views": 35
+      }
     ]
   },
   {
@@ -27,8 +39,20 @@
     "genero": "Rock nacional",
     "descricao": "Obra-prima poética do Legião Urbana, com letra sobre o tempo e a memória que emociona do início ao fim.",
     "resenhas": [
-      { "usuario": "SuperVinil", "nota": 5, "texto": "A letra é de uma beleza rara. Ouço até hoje e sempre arrepia.", "curtidas": 120, "views": 300 },
-      { "usuario": "MariaJosé", "nota": 5, "texto": "Renato Russo escrevia como ninguém.", "curtidas": 85, "views": 210 }
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "A letra é de uma beleza rara. Ouço até hoje e sempre arrepia.",
+        "curtidas": 120,
+        "views": 300
+      },
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Renato Russo escrevia como ninguém.",
+        "curtidas": 85,
+        "views": 210
+      }
     ]
   },
   {
@@ -43,8 +67,20 @@
     "genero": "Rock / Skate Punk / Reggae",
     "descricao": "Clássico atemporal do skate punk nacional, com a voz e a atitude inesquecíveis do Chorão.",
     "resenhas": [
-      { "usuario": "Ciclaninho", "nota": 5, "texto": "Hino da minha adolescência. Chorão faz falta.", "curtidas": 76, "views": 180 },
-      { "usuario": "Amo_música", "nota": 4, "texto": "Energia pura, não tem como não cantar junto.", "curtidas": 30, "views": 95 }
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "Hino da minha adolescência. Chorão faz falta.",
+        "curtidas": 76,
+        "views": 180
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 4,
+        "texto": "Energia pura, não tem como não cantar junto.",
+        "curtidas": 30,
+        "views": 95
+      }
     ]
   },
   {
@@ -59,8 +95,20 @@
     "genero": "Rock alternativo / MPB",
     "descricao": "Sutil, romântica e perfeita no álbum Ventura. Uma das composições mais bonitas dos Hermanos.",
     "resenhas": [
-      { "usuario": "MariaJosé", "nota": 5, "texto": "Delicada e triste ao mesmo tempo. Uma das minhas favoritas.", "curtidas": 64, "views": 150 },
-      { "usuario": "SuperVinil", "nota": 5, "texto": "Ventura é um disco perfeito e essa faixa é a prova.", "curtidas": 41, "views": 120 }
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Delicada e triste ao mesmo tempo. Uma das minhas favoritas.",
+        "curtidas": 64,
+        "views": 150
+      },
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "Ventura é um disco perfeito e essa faixa é a prova.",
+        "curtidas": 41,
+        "views": 120
+      }
     ]
   },
   {
@@ -75,8 +123,20 @@
     "genero": "Preencha aqui",
     "descricao": "Preencha aqui a descrição da música.",
     "resenhas": [
-      { "usuario": "Ciclaninho", "nota": 4, "texto": "Melodia marcante e letra profunda.", "curtidas": 10, "views": 40 },
-      { "usuario": "Amo_música", "nota": 4, "texto": "Descobri a banda por essa música e fiquei fã.", "curtidas": 7, "views": 28 }
+      {
+        "usuario": "Ciclaninho",
+        "nota": 4,
+        "texto": "Melodia marcante e letra profunda.",
+        "curtidas": 10,
+        "views": 40
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 4,
+        "texto": "Descobri a banda por essa música e fiquei fã.",
+        "curtidas": 7,
+        "views": 28
+      }
     ]
   },
   {
@@ -91,8 +151,20 @@
     "genero": "Rock nacional",
     "descricao": "Balada inesquecível dos Paralamas do Sucesso, com arranjo rico e vocal emocionante.",
     "resenhas": [
-      { "usuario": "MariaJosé", "nota": 5, "texto": "Uma das baladas mais bonitas do rock brasileiro.", "curtidas": 55, "views": 140 },
-      { "usuario": "SuperVinil", "nota": 5, "texto": "O vocal do Herbert nessa música é emocionante.", "curtidas": 33, "views": 100 }
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Uma das baladas mais bonitas do rock brasileiro.",
+        "curtidas": 55,
+        "views": 140
+      },
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "O vocal do Herbert nessa música é emocionante.",
+        "curtidas": 33,
+        "views": 100
+      }
     ]
   },
   {
@@ -107,8 +179,20 @@
     "genero": "Rock / Indie",
     "descricao": "O Terno com um som indie marcante e letras sarcásticas com tom de confissão.",
     "resenhas": [
-      { "usuario": "Ciclaninho", "nota": 5, "texto": "Letra ácida e melodia grudenta. Tim Bernardes é um gênio.", "curtidas": 28, "views": 85 },
-      { "usuario": "Amo_música", "nota": 5, "texto": "Combinação perfeita de ironia e sensibilidade.", "curtidas": 19, "views": 60 }
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "Letra ácida e melodia grudenta. Tim Bernardes é um gênio.",
+        "curtidas": 28,
+        "views": 85
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 5,
+        "texto": "Combinação perfeita de ironia e sensibilidade.",
+        "curtidas": 19,
+        "views": 60
+      }
     ]
   },
   {
@@ -123,8 +207,20 @@
     "genero": "Rock cômico",
     "descricao": "Energia, humor e irreverência dos Mamonas Assassinas, que marcaram gerações.",
     "resenhas": [
-      { "usuario": "SuperVinil", "nota": 5, "texto": "Impossível ouvir sem rir. Nostalgia total.", "curtidas": 90, "views": 220 },
-      { "usuario": "Ciclaninho", "nota": 4, "texto": "Divertida do começo ao fim.", "curtidas": 45, "views": 130 }
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "Impossível ouvir sem rir. Nostalgia total.",
+        "curtidas": 90,
+        "views": 220
+      },
+      {
+        "usuario": "Ciclaninho",
+        "nota": 4,
+        "texto": "Divertida do começo ao fim.",
+        "curtidas": 45,
+        "views": 130
+      }
     ]
   },
   {
@@ -139,8 +235,20 @@
     "genero": "Rock nacional",
     "descricao": "Engenheiros do Hawaii trazendo crítica social refinada e acordes inconfundíveis.",
     "resenhas": [
-      { "usuario": "MariaJosé", "nota": 5, "texto": "Crítica social inteligente, como só o Humberto Gessinger faz.", "curtidas": 22, "views": 70 },
-      { "usuario": "Amo_música", "nota": 4, "texto": "Os acordes são inconfundíveis.", "curtidas": 14, "views": 45 }
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Crítica social inteligente, como só o Humberto Gessinger faz.",
+        "curtidas": 22,
+        "views": 70
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 4,
+        "texto": "Os acordes são inconfundíveis.",
+        "curtidas": 14,
+        "views": 45
+      }
     ]
   },
   {
@@ -155,8 +263,20 @@
     "genero": "Rock nacional",
     "descricao": "Um dos maiores hits do Capital Inicial, hino do rock nacional dos anos 2000.",
     "resenhas": [
-      { "usuario": "SuperVinil", "nota": 5, "texto": "Todo show do Capital termina com o público cantando essa.", "curtidas": 60, "views": 160 },
-      { "usuario": "Ciclaninho", "nota": 5, "texto": "A versão acústica ficou ainda mais bonita.", "curtidas": 38, "views": 105 }
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "Todo show do Capital termina com o público cantando essa.",
+        "curtidas": 60,
+        "views": 160
+      },
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "A versão acústica ficou ainda mais bonita.",
+        "curtidas": 38,
+        "views": 105
+      }
     ]
   },
   {
@@ -171,8 +291,20 @@
     "genero": "Rock alternativo / MPB",
     "descricao": "Faixa memorável com a essência e a sonoridade alternativa do Los Hermanos.",
     "resenhas": [
-      { "usuario": "MariaJosé", "nota": 4, "texto": "Letra bem humorada e melancólica ao mesmo tempo.", "curtidas": 26, "views": 80 },
-      { "usuario": "Amo_música", "nota": 5, "texto": "Bloco do Eu Sozinho é um discão.", "curtidas": 18, "views": 58 }
+      {
+        "usuario": "MariaJosé",
+        "nota": 4,
+        "texto": "Letra bem humorada e melancólica ao mesmo tempo.",
+        "curtidas": 26,
+        "views": 80
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 5,
+        "texto": "Bloco do Eu Sozinho é um discão.",
+        "curtidas": 18,
+        "views": 58
+      }
     ]
   },
   {
@@ -187,8 +319,356 @@
     "genero": "Rock nacional",
     "descricao": "\"Temos nosso próprio tempo\" é uma das composições mais icônicas da música brasileira.",
     "resenhas": [
-      { "usuario": "SuperVinil", "nota": 5, "texto": "Uma música que atravessa gerações.", "curtidas": 110, "views": 280 },
-      { "usuario": "MariaJosé", "nota": 5, "texto": "Esse refrão resume muita coisa da vida.", "curtidas": 72, "views": 190 }
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "Uma música que atravessa gerações.",
+        "curtidas": 110,
+        "views": 280
+      },
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Esse refrão resume muita coisa da vida.",
+        "curtidas": 72,
+        "views": 190
+      }
+    ]
+  },
+  {
+    "id": "sera-legiao-urbana",
+    "nome": "Será",
+    "imagem": "sera.jpg",
+    "nota": 5,
+    "banda": "Legião Urbana",
+    "bandaId": "legiao-urbana",
+    "album": "Legião Urbana",
+    "ano": 1985,
+    "genero": "Rock nacional",
+    "descricao": "Uma das faixas mais marcantes do primeiro disco da Legião, com energia jovem e uma letra cheia de inquietação.",
+    "resenhas": [
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "O primeiro disco da Legião já nasceu clássico. Essa faixa é perfeita.",
+        "curtidas": 58,
+        "views": 140
+      },
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "Tem uma urgência que poucas músicas conseguem passar.",
+        "curtidas": 31,
+        "views": 90
+      }
+    ]
+  },
+  {
+    "id": "pais-e-filhos-legiao-urbana",
+    "nome": "Pais e Filhos",
+    "imagem": "paisefilhos.jpg",
+    "nota": 5,
+    "banda": "Legião Urbana",
+    "bandaId": "legiao-urbana",
+    "album": "As Quatro Estações",
+    "ano": 1989,
+    "genero": "Rock nacional",
+    "descricao": "Balada sobre as relações dentro da família, uma das músicas mais queridas do repertório da Legião Urbana.",
+    "resenhas": [
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Toda vez que ouço lembro da minha família. Muito sensível.",
+        "curtidas": 97,
+        "views": 240
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 5,
+        "texto": "As Quatro Estações é o disco mais maduro da banda.",
+        "curtidas": 44,
+        "views": 115
+      }
+    ]
+  },
+  {
+    "id": "exagerado-cazuza",
+    "nome": "Exagerado",
+    "imagem": "exagerado.jpg",
+    "nota": 5,
+    "banda": "Cazuza",
+    "bandaId": "cazuza",
+    "album": "Exagerado",
+    "ano": 1985,
+    "genero": "Rock nacional",
+    "descricao": "Faixa que abriu a carreira solo de Cazuza, intensa, teatral e com a personalidade inconfundível do artista.",
+    "resenhas": [
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "Cazuza era puro sentimento. Essa música é a cara dele.",
+        "curtidas": 82,
+        "views": 200
+      },
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "Refrão que todo mundo sabe cantar, em qualquer bar.",
+        "curtidas": 49,
+        "views": 130
+      }
+    ]
+  },
+  {
+    "id": "alagados-paralamas",
+    "nome": "Alagados",
+    "imagem": "alagados.jpg",
+    "nota": 5,
+    "banda": "Paralamas do Sucesso",
+    "bandaId": null,
+    "album": "Selvagem?",
+    "ano": 1986,
+    "genero": "Rock nacional / Reggae",
+    "descricao": "Mistura de rock e reggae dos Paralamas, com um olhar social sobre a desigualdade que continua atual.",
+    "resenhas": [
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "Mais atual do que nunca. A guitarra do Herbert é show.",
+        "curtidas": 61,
+        "views": 150
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 5,
+        "texto": "Selvagem? mostra como os Paralamas misturavam estilos.",
+        "curtidas": 27,
+        "views": 75
+      }
+    ]
+  },
+  {
+    "id": "garota-nacional-skank",
+    "nome": "Garota Nacional",
+    "imagem": "garotanacional.jpg",
+    "nota": 4,
+    "banda": "Skank",
+    "bandaId": "skank",
+    "album": "Samba Poconé",
+    "ano": 1996,
+    "genero": "Pop rock / Reggae",
+    "descricao": "Hit do Skank com refrão grudento e a mistura de pop, rock e reggae que marcou a banda nos anos 90.",
+    "resenhas": [
+      {
+        "usuario": "Ciclaninho",
+        "nota": 4,
+        "texto": "Som leve e gostoso, perfeito pra ouvir no verão.",
+        "curtidas": 35,
+        "views": 100
+      },
+      {
+        "usuario": "SuperVinil",
+        "nota": 4,
+        "texto": "Samba Poconé é um dos melhores discos do Skank.",
+        "curtidas": 22,
+        "views": 70
+      }
+    ]
+  },
+  {
+    "id": "sonifera-ilha-titas",
+    "nome": "Sonífera Ilha",
+    "imagem": "sonifera.jpg",
+    "nota": 4,
+    "banda": "Titãs",
+    "bandaId": "titas",
+    "album": "Titãs",
+    "ano": 1984,
+    "genero": "Rock nacional / Pop rock",
+    "descricao": "Primeiro grande sucesso dos Titãs, com cara de new wave e muita energia, direto do disco de estreia.",
+    "resenhas": [
+      {
+        "usuario": "Amo_música",
+        "nota": 4,
+        "texto": "Os Titãs começaram com tudo. Som bem anos 80.",
+        "curtidas": 29,
+        "views": 85
+      },
+      {
+        "usuario": "MariaJosé",
+        "nota": 4,
+        "texto": "Divertida e meio estranha, do jeito que eu gosto.",
+        "curtidas": 16,
+        "views": 50
+      }
+    ]
+  },
+  {
+    "id": "mulher-de-fases-raimundos",
+    "nome": "Mulher de Fases",
+    "imagem": "mulherdefases.jpg",
+    "nota": 4,
+    "banda": "Raimundos",
+    "bandaId": "raimundos",
+    "album": "Lavô Tá Novo",
+    "ano": 1995,
+    "genero": "Hardcore / Forró core",
+    "descricao": "Sucesso dos Raimundos que une peso de hardcore com o balanço do forró, num som totalmente original.",
+    "resenhas": [
+      {
+        "usuario": "SuperVinil",
+        "nota": 4,
+        "texto": "Só os Raimundos conseguiam misturar forró com hardcore.",
+        "curtidas": 52,
+        "views": 130
+      },
+      {
+        "usuario": "Ciclaninho",
+        "nota": 4,
+        "texto": "Pesada e engraçada. Nostalgia dos anos 90.",
+        "curtidas": 24,
+        "views": 68
+      }
+    ]
+  },
+  {
+    "id": "mascara-pitty",
+    "nome": "Máscara",
+    "imagem": "mascara.jpg",
+    "nota": 5,
+    "banda": "Pitty",
+    "bandaId": "pitty",
+    "album": "Anacrônico",
+    "ano": 2005,
+    "genero": "Rock alternativo",
+    "descricao": "Faixa de Pitty com guitarras fortes e uma letra sobre as máscaras que a gente usa no dia a dia.",
+    "resenhas": [
+      {
+        "usuario": "MariaJosé",
+        "nota": 5,
+        "texto": "A voz da Pitty é muito forte. Fui fã desde o primeiro disco.",
+        "curtidas": 47,
+        "views": 120
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 5,
+        "texto": "Rock com atitude e letra que faz pensar.",
+        "curtidas": 25,
+        "views": 72
+      }
+    ]
+  },
+  {
+    "id": "roots-bloody-roots-sepultura",
+    "nome": "Roots Bloody Roots",
+    "imagem": "roots.jpg",
+    "nota": 5,
+    "banda": "Sepultura",
+    "bandaId": "sepultura",
+    "album": "Roots",
+    "ano": 1996,
+    "genero": "Groove metal",
+    "descricao": "Faixa de abertura do álbum Roots, com riffs pesados e percussão brasileira que deram um som único ao Sepultura.",
+    "resenhas": [
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "O riff de abertura é pesado demais. Metal brasileiro no mundo.",
+        "curtidas": 66,
+        "views": 170
+      },
+      {
+        "usuario": "SuperVinil",
+        "nota": 5,
+        "texto": "Roots mudou o jeito de pensar o metal.",
+        "curtidas": 39,
+        "views": 105
+      }
+    ]
+  },
+  {
+    "id": "anna-julia-los-hermanos",
+    "nome": "Anna Júlia",
+    "imagem": "annajulia.jpg",
+    "nota": 4,
+    "banda": "Los Hermanos",
+    "bandaId": "los-hermanos",
+    "album": "Los Hermanos",
+    "ano": 1999,
+    "genero": "Rock alternativo / Pop rock",
+    "descricao": "O grande hit que apresentou o Los Hermanos ao Brasil, leve e divertida, com refrão fácil de cantar.",
+    "resenhas": [
+      {
+        "usuario": "Amo_música",
+        "nota": 4,
+        "texto": "Foi a primeira música dos Hermanos que eu conheci.",
+        "curtidas": 43,
+        "views": 110
+      },
+      {
+        "usuario": "Ciclaninho",
+        "nota": 4,
+        "texto": "Simples, direta e impossível de tirar da cabeça.",
+        "curtidas": 21,
+        "views": 66
+      }
+    ]
+  },
+  {
+    "id": "inutil-ultraje-a-rigor",
+    "nome": "Inútil",
+    "imagem": "inutil.jpg",
+    "nota": 4,
+    "banda": "Ultraje a Rigor",
+    "bandaId": "ultraje-a-rigor",
+    "album": "Nós Vamos Invadir Sua Praia",
+    "ano": 1985,
+    "genero": "Rock nacional / Punk",
+    "descricao": "Crítica bem-humorada e direta do Ultraje a Rigor, que virou um dos hinos do rock dos anos 80.",
+    "resenhas": [
+      {
+        "usuario": "SuperVinil",
+        "nota": 4,
+        "texto": "Humor ácido que continua atual, mesmo décadas depois.",
+        "curtidas": 37,
+        "views": 95
+      },
+      {
+        "usuario": "MariaJosé",
+        "nota": 4,
+        "texto": "Direta, rápida e debochada. Gosto muito.",
+        "curtidas": 15,
+        "views": 48
+      }
+    ]
+  },
+  {
+    "id": "maluco-beleza-raul-seixas",
+    "nome": "Maluco Beleza",
+    "imagem": "malucobeleza.jpg",
+    "nota": 5,
+    "banda": "Raul Seixas",
+    "bandaId": "raul-seixas",
+    "album": "Novo Aeon",
+    "ano": 1975,
+    "genero": "Rock / Baião rock",
+    "descricao": "Uma das músicas mais conhecidas de Raul Seixas, que reforçou sua imagem de artista livre e fora do comum.",
+    "resenhas": [
+      {
+        "usuario": "Ciclaninho",
+        "nota": 5,
+        "texto": "Raul era um gênio à frente do tempo. Música eterna.",
+        "curtidas": 88,
+        "views": 215
+      },
+      {
+        "usuario": "Amo_música",
+        "nota": 5,
+        "texto": "Todo mundo deveria ouvir Raul pelo menos uma vez.",
+        "curtidas": 40,
+        "views": 110
+      }
     ]
   }
 ]
