@@ -99,11 +99,13 @@
     "nome": "Venere Vai Venus",
     "imagem": "Venere vai Venus.jpg",
     "nota": 4,
-    "origem": "Preencha aqui",
-    "formacao": "",
-    "genero": "Preencha aqui",
-    "descricao": "Preencha aqui a descrição da banda.",
-    "albuns": [],
+    "origem": "São Paulo SP",
+    "formacao": "2022",
+    "genero": "Rock Alternativo e o Indie Rock",
+    "descricao": "Uma banda com 4 integrantes que representa muito bem o rock contemporâneo com letras e ritmos impactantes.",
+    "albuns": [
+      "Divino"
+    ],
     "resenhas": [
       {
         "usuario": "Ciclaninho",
@@ -361,11 +363,13 @@
     "nome": "Foto em Grupo",
     "imagem": "fotoemgrupo.jpg",
     "nota": 5,
-    "origem": "Preencha aqui",
-    "formacao": "",
-    "genero": "Preencha aqui",
+    "origem": "São Paulo SP",
+    "formacao": "2025",
+    "genero": "MPB, pop, folk e indie",
     "descricao": "Preencha aqui a descrição da banda.",
-    "albuns": [],
+    "albuns": [
+      "Foto em Grupo"
+    ],
     "resenhas": [
       {
         "usuario": "Ciclaninho",
