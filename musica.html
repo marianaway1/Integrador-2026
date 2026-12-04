@@ -190,13 +190,14 @@
         return;
       }
 
+      // nome, capa e descrição
       document.title = m.nome + " - Eufonia";
       document.getElementById("musicaImg").src = m.imagem;
       document.getElementById("musicaImg").alt = m.nome;
       document.getElementById("musicaNome").textContent = m.nome;
       document.getElementById("musicaDescricao").textContent = ok(m.descricao) ? m.descricao : "";
 
-      // Banda (com link para banda.html quando ela existe no bandas.json)
+      // banda (com link para banda.html quando existe bandaId)
       const artista = document.getElementById("musicaArtista");
       if (ok(m.banda)) {
         artista.append("por ");
@@ -210,9 +211,11 @@
         }
       }
 
+      // álbum • ano • gênero (só os que estão preenchidos)
       document.getElementById("musicaMeta").textContent =
         [m.album, m.ano, m.genero].filter(ok).join(" • ");
 
+      // estrelas
       const nota = document.getElementById("musicaNota");
       for (let i = 1; i <= 5; i++) {
         const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -222,13 +225,9 @@
         nota.appendChild(svg);
       }
 
-      const qtd = (m.resenhas || []).length;
-      const btn = document.getElementById("btnResenhas");
-      btn.href = "resenhas.html?tipo=musica&id=" + encodeURIComponent(m.id);
-      btn.textContent = qtd ? "Ver resenhas (" + qtd + ")" : "Ver resenhas";
-
       document.getElementById("musica").hidden = false;
     } catch (e) {
+      console.error(e);
       erro.textContent = "Não foi possível carregar as informações da música.";
       erro.hidden = false;
     }
