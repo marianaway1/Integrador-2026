@@ -478,7 +478,7 @@
   {
     "id": "sonifera-ilha-titas",
     "nome": "Sonífera Ilha",
-    "imagem": "sonifera.jpg",
+    "imagem": "soniferailha.jpg",
     "nota": 4,
     "banda": "Titãs",
     "bandaId": "titas",
@@ -506,7 +506,7 @@
   {
     "id": "mulher-de-fases-raimundos",
     "nome": "Mulher de Fases",
-    "imagem": "mulherdefases.jpg",
+    "imagem": "mulher.jpg",
     "nota": 4,
     "banda": "Raimundos",
     "bandaId": "raimundos",
@@ -590,7 +590,7 @@
   {
     "id": "anna-julia-los-hermanos",
     "nome": "Anna Júlia",
-    "imagem": "annajulia.jpg",
+    "imagem": "anna.jpg",
     "nota": 4,
     "banda": "Los Hermanos",
     "bandaId": "los-hermanos",
@@ -646,7 +646,7 @@
   {
     "id": "maluco-beleza-raul-seixas",
     "nome": "Maluco Beleza",
-    "imagem": "malucobeleza.jpg",
+    "imagem": "maluco.jpg",
     "nota": 5,
     "banda": "Raul Seixas",
     "bandaId": "raul-seixas",
