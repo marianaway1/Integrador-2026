@@ -239,49 +239,6 @@
         </div>
 
         <div class="tab-panel" id="tab-musicas">
-          <div class="admin-form">
-            <div class="form-row">
-              <div class="form-group">
-                <label>Nome da música</label>
-                <input type="text" class="input-field" id="nm-nome" placeholder="Ex: Tempo Perdido" />
-              </div>
-              <div class="form-group">
-                <label>Banda</label>
-                <select class="input-field" id="nm-banda"></select>
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label>Álbum</label>
-                <input type="text" class="input-field" id="nm-album" />
-              </div>
-              <div class="form-group">
-                <label>Ano</label>
-                <input type="number" class="input-field" id="nm-ano" />
-              </div>
-              <div class="form-group">
-                <label>Gênero</label>
-                <input type="text" class="input-field" id="nm-genero" />
-              </div>
-            </div>
-            <div class="form-row">
-              <div class="form-group">
-                <label>Imagem (nome do arquivo)</label>
-                <input type="text" class="input-field" id="nm-imagem" placeholder="Ex: capa.jpg" />
-              </div>
-              <div class="form-group">
-                <label>Nota</label>
-                <select class="input-field" id="nm-nota">
-                  <option>5</option><option>4</option><option>3</option><option>2</option><option>1</option>
-                </select>
-              </div>
-            </div>
-            <div class="form-group">
-              <label>Descrição</label>
-              <textarea class="input-field" id="nm-descricao"></textarea>
-            </div>
-            <button class="action-btn" id="btn-add-musica">ADICIONAR MÚSICA</button>
-          </div>
           <div class="toolbar">
             <input type="text" class="input-field" id="busca-musicas" placeholder="Buscar música, banda, álbum ou gênero" />
             <span class="count" id="count-musicas"></span>
@@ -362,7 +319,6 @@
     const $ = (id) => document.getElementById(id);
     const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     const norm = (s) => String(s ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    const slug = (s) => norm(s).replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
     const media = (lista) => lista.length ? (lista.reduce((t, n) => t + Number(n || 0), 0) / lista.length).toFixed(1) : '—';
 
     let toastTimer;
@@ -504,15 +460,8 @@
       $('tbody-usuarios').innerHTML = linhas.length ? linhas.join('') : linhaVazia(4, 'Nenhum usuário encontrado.');
     }
 
-    function renderSelectBandas() {
-      const sel = $('nm-banda');
-      const atual = sel.value;
-      sel.innerHTML = bandas.map((b) => `<option value="${esc(b.id)}">${esc(b.nome)}</option>`).join('');
-      if (atual) sel.value = atual;
-    }
-
     function renderTudo() {
-      renderResumo(); renderResenhas(); renderMusicas(); renderBandas(); renderUsuarios(); renderSelectBandas();
+      renderResumo(); renderResenhas(); renderMusicas(); renderBandas(); renderUsuarios();
     }
 
     /* ===== Ações ===== */
@@ -551,30 +500,6 @@
         salvar(); renderTudo(); showToast('Resenhas do usuário apagadas.');
       });
     }
-
-    $('btn-add-musica').addEventListener('click', () => {
-      const nome = $('nm-nome').value.trim();
-      const bandaId = $('nm-banda').value;
-      const banda = bandas.find((b) => b.id === bandaId);
-      if (!nome || !banda) { showToast('Preencha o nome e escolha uma banda.'); return; }
-      const id = `${slug(nome)}-${banda.id}`;
-      if (musicas.some((m) => m.id === id)) { showToast('Essa música já existe para essa banda.'); return; }
-      musicas.push({
-        id,
-        nome,
-        imagem: $('nm-imagem').value.trim(),
-        nota: Number($('nm-nota').value),
-        banda: banda.nome,
-        bandaId: banda.id,
-        album: $('nm-album').value.trim(),
-        ano: $('nm-ano').value ? Number($('nm-ano').value) : '',
-        genero: $('nm-genero').value.trim(),
-        descricao: $('nm-descricao').value.trim(),
-        resenhas: []
-      });
-      ['nm-nome', 'nm-album', 'nm-ano', 'nm-genero', 'nm-imagem', 'nm-descricao'].forEach((k) => { $(k).value = ''; });
-      salvar(); renderTudo(); showToast('Música adicionada.');
-    });
 
     $('busca-resenhas').addEventListener('input', renderResenhas);
     $('filtro-resenhas').addEventListener('change', renderResenhas);
